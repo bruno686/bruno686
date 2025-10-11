@@ -1,6 +1,4 @@
-## Zhuangzhuang He
-- 🔭 I'm a final-year master student working on LLM Reasoning, Agent and so on.
-- 🌱 I'm thrilled to learn so much valuable knowledge in this world.
+## Yicheng He
 
 <!--
 **bruno686/bruno686** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
